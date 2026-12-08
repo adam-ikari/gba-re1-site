@@ -104,7 +104,7 @@ f080 量到 y = 93/125/99/88/82/75/71,3040 量到 95/127/121/116/114/112/111, �
 
 ## 房间演示: 走进门, 换到另一个房间 (视频)
 
-<video controls playsinline preload="metadata" width="720" style="max-width:100%;image-rendering:pixelated" src="./room_demo.mp4"></video>
+<video controls playsinline preload="metadata" width="720" style="max-width:100%;image-rendering:pixelated" :src="'room_demo.mp4'"></video>
 
 720×480 (240×160 的 3 倍最近邻), 60 fps, 24.95 秒, 1.4 MB。一条连续的玩法演示:
 群戏基准 → 菜单 → 说明页 → 玩法态在餐厅里向左走 → **走进门换房** → 主大厅 cam0。
